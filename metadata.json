@@ -1,0 +1,5 @@
+{
+  "name": "Minimal Todo",
+  "description": "A clean, minimal todo list application built with React, Vite, and Tailwind CSS.",
+  "requestFramePermissions": []
+}
